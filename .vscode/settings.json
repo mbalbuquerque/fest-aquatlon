@@ -12,5 +12,6 @@
         "**/.plugin_symlinks": true,
         ".mule": true
     },
-    "liveServer.settings.port": 5501
+    "liveServer.settings.port": 5501,
+    "python.terminal.useEnvFile": true
 }
