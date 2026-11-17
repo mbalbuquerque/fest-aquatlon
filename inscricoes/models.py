@@ -15,7 +15,7 @@ PROMO_END = timezone.datetime(
 ).date()
 
 LOT_END = timezone.datetime(
-    2026, 11, 16
+    2026, 11, 20
 ).date()
 
 MAX_SLOTS_GERAL = 210
