@@ -29,6 +29,7 @@ ALLOWED_HOSTS = [
 
 
 
+
 INSTALLED_APPS = [
     "django.contrib.admin",
     "django.contrib.auth",
@@ -174,3 +175,20 @@ if not DEBUG:
 
     # Evita que o site seja carregado em iframe externo
     X_FRAME_OPTIONS = "DENY"
+
+    LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "handlers": {
+        "console": {
+            "class": "logging.StreamHandler",
+        },
+    },
+    "loggers": {
+        "django": {
+            "handlers": ["console"],
+            "level": "ERROR",
+            "propagate": False,
+        },
+    },
+}
