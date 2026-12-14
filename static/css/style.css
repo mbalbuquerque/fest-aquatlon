@@ -675,6 +675,8 @@ img {
     color: #ffffff;
     text-decoration: none;
     font-weight: 700;
+    gap: 12px; /* ajuste para 16px ou 20px se quiser mais espaço */
+    margin-top: 16px; /* afasta do texto acima, se precisar */
 }
 
 .btn-regulamento:hover {
